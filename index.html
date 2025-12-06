@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Professional Portfolio — Angelica De Asis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <strong>Professional Portfolio</strong>
+      </div>
+
+      <button id="navToggle" class="tiramisu" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="mainNav" class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <div class="profile-card">
+            <img src="c:\Users\Acer\Documents\Professional Website\profile.jpg.jpg" alt="Profile photo" class="profile-img">
+            <div class="name-block">
+              <h1>Hi, I'm <span class="accent">Angelica</span></h1>
+              <h2 class="lastname">De Asis</h2>
+              <p class="tagline">ICT Student / Frontend Developer</p>
+              <p class="intro">
+                I’m an aspiring frontend developer focused on creating modern, user-centered web experiences.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#contact" class="btn btn-primary">Contact Me</a>
+                <a href="#skills" class="btn btn-ghost">See Skills</a>
+              </div>
+
+              <div class="social-icons">
+                <a href="https://www.facebook.com/deasisangelicaroscales3/" aria-label="facebook" class="social">f</a>
+                <a href="https://www.instagram.com/angiee_lxyy/" aria-label="instagram" class="social">ig</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="about-snapshot">
+            <h3>Who Am I</h3>
+            <p>
+              An ICT student determined to become a frontend developer and turn my passion into a career.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="lead">
+          An aspiring frontend developer committed to mastering web design and development, with the goal of creating efficient, user-centered digital experiences.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+
+          <div class="project-card">
+            <img src="c:\Users\Acer\Documents\Professional Website\Project.jpg.jpeg" alt="3 Pages Website screenshot" class="project-img">
+            <h3>3-Pages Website</h3>
+            <p>A simple fan website built with HTML and CSS, showcasing Jennie Kim’s visuals and style. I created the layout, design, and overall theme.</p>
+            <div class="project-links">
+              <a href="https://github.com/deasisangelica274-jpg/deasisangie.git" class="btn btn-ghost">View Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="c:\Users\Acer\Documents\Professional Website\calcu.jpg.jpeg" alt="Calculator screenshot" class="project-img">
+            <h3>Calculator</h3>
+            <p>A simple calculator built using HTML, CSS, and JavaScript. I created the layout and added basic math functionality.</p>
+            <div class="project-links">
+              <a href="https://github.com/deasisangelica274-jpg/deasisangelica.git" class="btn btn-ghost">View Code</a>
+            </div>
+          </div>
+
+          <div class="project-card">
+            <img src="c:\Users\Acer\Documents\Professional Website\portfolio.jpeg" alt="Personal portfolio screenshot" class="project-img">
+            <h3>Personal Portfolio</h3>
+            <p>A personal website built with HTML, CSS, to showcase my Hobbies, Gallery, and goals as an aspiring frontend developer.</p>
+            <div class="project-links">
+              <a href="https://github.com/deasisangelica274-jpg/sampleweb.git" class="btn btn-ghost">View Code</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">JavaScript</div>
+          <div class="skill">Python</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="lead">If you'd like to reach me, send an email or message on social media.</p>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label>
+            <span class="label-text">Email</span>
+            <input type="email" name="email" id="email" placeholder="Your Email" required>
+          </label>
+
+          <label>
+            <span class="label-text">Name</span>
+            <input type="text" name="name" id="name" placeholder="Your Name" required>
+          </label>
+
+          <label>
+            <span class="label-text">Message</span>
+            <textarea name="message" id="message" placeholder="Write your message..." rows="5" required></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary full">Send Message</button>
+          <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-box">
+          <h4>Socials</h4>
+          <p>Facebook: <a href="https://www.facebook.com/deasisangelicaroscales3/">Angelica Deasis</a></p>
+          <p>Instagram: <a href="https://www.instagram.com/angiee_lxyy/">angiee_lxyy</a></p>
+          <p>Location: 📍Garcia Tapaz, Capiz</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
